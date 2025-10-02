@@ -1,0 +1,47 @@
+body {
+    background-color: #0f172a;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    max-width: 700px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#linkthing {
+    font-size: 15px;
+    margin: auto;
+    border: none;
+    background-color: #1e293b;
+    border-radius: 25px;
+    padding: 10px;
+    height: auto;
+    width: 500px;
+}
+
+a {
+    color: white;
+}
+
+#main-title {
+  color: white;
+  font-size: 56px;
+}
+
+p {
+    color: #617990;
+    font-size: 19px;
+}
+
+button {
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 150px;
+    height: auto;
+    padding: 15px;
+    margin: 10px;
+    border: none;
+    color: white;
+    background-color: #4f45e5;
+}
